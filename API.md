@@ -52,6 +52,7 @@ RESPONSE:
       id: #, -sequental integers  
       sender:{userName},  
       message:{message},  
+      hasPassword:{hasPassword},  
       timeStamp:{timestamp} -unix timestamp in seconds   
     }  
   ]  
