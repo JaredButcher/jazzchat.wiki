@@ -12,6 +12,9 @@ RESPONSE:
 &nbsp;&nbsp;}  
 &nbsp;]  
   
+DELETE /room/{roomID}  
+&nbsp;adminPassword:{adminPassword}  
+  
 GET /room/{roomID}  
 REQUEST:  
 &nbsp;accessPassword:{accessPassword},  
@@ -37,8 +40,8 @@ WEBSOCKET
 REQUEST  
 &nbsp;subscribe:{roomId}  
   
-REQUEST 
-&nbsp;unsubscribe:{roomId} 
+REQUEST   
+&nbsp;unsubscribe:{roomId}  
    
 RESPONSE  
 &nbsp;roomId:{roomId},  
