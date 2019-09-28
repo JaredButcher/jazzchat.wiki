@@ -8,8 +8,7 @@ REQUEST:
 RESPONSE:  
   successful:{bool},   
   errMsg:{errorMsg}  
-RESPONSE STATUS CODES:
-  200: OK  
+RESPONSE STATUS CODES:  
   401: UNAUTHORIZED - password is incorrect 
   422: UNPROCESSABLE ENTITY- argument is too long or missing   
 
@@ -22,7 +21,7 @@ RESPONSE:
       name:{roomName},  
       description:{description},  
     }  
-  ]  
+  ]   
   
 DELETE /room/{roomID}  
 REQUEST:  
@@ -30,6 +29,10 @@ REQUEST:
 RESPONSE:  
   successful:{bool},  
   errMsg:{errorMsg}  
+RESPONSE STATUS CODES:  
+  401: UNAUTHORIZED - password is incorrect  
+  404: NOT FOUND - room not found  
+  422: UNPROCESSABLE ENTITY- argument is too long or missing  
   
 GET /room/{roomID}  
 REQUEST:  
@@ -48,16 +51,26 @@ RESPONSE:
       timeStamp:{timestamp}  
     }  
   ]  
+RESPONSE STATUS CODES:  
+  401: UNAUTHORIZED - password is incorrect  
+  404: NOT FOUND - room not found  
+  422: UNPROCESSABLE ENTITY- argument is too long or missing  
   
 POST /room/{roomID}/message  
 REQUEST:  
   user:{userName},  
-  message:{message}  
+  message:{message},  
+  accessPassword:{accessPassword}, -optional  
 RESPONSE:  
   successful:{bool},  
-  errMsg:{errorMsg}  
+  errMsg:{errorMsg},  
+  messageId:{messageId}  
+RESPONSE STATUS CODES:  
+  401: UNAUTHORIZED - password is incorrect  
+  404: NOT FOUND - room not found  
+  422: UNPROCESSABLE ENTITY- argument is too long or missing  
     
-WEBSOCKET  
+WEBSOCKET ----------------------------------------------  
 REQUEST:  
   subscribe:{
     roomId:{roomId},
@@ -66,11 +79,15 @@ REQUEST:
 RESPONSE:  
   successful:{bool},  
   errorMsg:{errorMsg}  
+RESPONSE STATUS CODES:  
+  401: UNAUTHORIZED - password is incorrect  
+  404: NOT FOUND - room not found  
+  422: UNPROCESSABLE ENTITY- argument is too long or missing  
   
-REQUEST   
+REQUEST:   
   unsubscribe:{roomId}  
    
-RESPONSE  
+UPDATE:  
   roomId:{roomId},  
   sender:{userName},  
   message{message}  
