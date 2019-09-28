@@ -5,8 +5,9 @@ POST /createRoom/
   adminPassword:{adminPassword},  
   accessPassword:{accessPassword}　-optional  
   
-GET /room/  
+GET /server/  
 RESPONSE:  
+  name:{serverName},
   rooms:[  
     {  
       id:{roomId},  
