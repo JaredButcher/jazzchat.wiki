@@ -6,7 +6,7 @@ REQUEST:
   adminPassword:{adminPassword},  
   accessPassword:{accessPassword}　-optional  
 RESPONSE:  
-  sucessful:{bool},  
+  successful:{bool},  
   errMsg:{errorMsg}  
   
 GET /server/  
@@ -24,7 +24,7 @@ DELETE /room/{roomID}
 REQUEST:  
   adminPassword:{adminPassword}  
 RESPONSE:  
-  sucessful:{bool},  
+  successful:{bool},  
   errMsg:{errorMsg}  
   
 GET /room/{roomID}  
@@ -49,7 +49,7 @@ REQUEST:
   user:{userName},  
   message:{message}  
 RESPONSE:  
-  sucessful:{bool},  
+  successful:{bool},  
   errMsg:{errorMsg}  
     
 WEBSOCKET  
@@ -59,7 +59,7 @@ REQUEST:
     accessPassword:{accessPassword} -optional  
   }  
 RESPONSE:  
-  sucessful:{bool},  
+  successful:{bool},  
   errorMsg:{errorMsg}  
   
 REQUEST   
