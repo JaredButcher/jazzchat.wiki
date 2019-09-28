@@ -34,6 +34,7 @@ REQUEST:
   messageOffset: {messageId}  
 RESPONSE:  
   successful:{bool},  
+  errMsg:{errorMsg},  
   name:{roomName},  
   messages:[  
     {  
