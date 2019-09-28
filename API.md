@@ -2,7 +2,7 @@
 POST /createRoom/  
   name:{roomName},  
   adminPassword:{adminPassword},  
-  accessPassword:{accessPassword}  
+  accessPassword:{accessPassword}　-optional  
   
 GET /room/  
 RESPONSE:  
@@ -18,7 +18,7 @@ DELETE /room/{roomID}
   
 GET /room/{roomID}  
 REQUEST:  
-  accessPassword:{accessPassword},  
+  accessPassword:{accessPassword}, -optional  
   messageCount: #,  
   messageOffset: #  
 RESPONSE:  
@@ -39,7 +39,10 @@ POST /server/{serverID}/message
   
 WEBSOCKET  
 REQUEST  
-  subscribe:{roomId}  
+  subscribe:{
+    roomId:{roomId},
+    accessPassword:{accessPassword} -optional  
+  }  
   
 REQUEST   
   unsubscribe:{roomId}  
