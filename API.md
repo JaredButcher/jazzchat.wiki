@@ -46,7 +46,7 @@ RESPONSE:
   successful:{bool},  
   errMsg:{errorMsg},  
   name:{roomName},  
-  messages:[  -ordered by roomId  
+  messages:[  -ordered by roomId oldest to newest
     {  
       id: #, -sequental integers  
       sender:{userName},  
