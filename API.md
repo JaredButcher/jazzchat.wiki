@@ -1,6 +1,7 @@
 ```
 POST /createRoom/  
   name:{roomName},  
+  description:{description},  
   adminPassword:{adminPassword},  
   accessPassword:{accessPassword}　-optional  
   
@@ -9,7 +10,8 @@ RESPONSE:
   rooms:[  
     {  
       id:{roomId},  
-      name:{roomName}  
+      name:{roomName},  
+      description:{description},  
     }  
   ]  
   
