@@ -1,7 +1,7 @@
 POST /createRoom/  
-*Tabspace*name:{roomName},  
-*Tabspace*adminPassword:{adminPassword},  
-*Tabspace*accessPassword:{accessPassword}  
+&nbsp;name:{roomName},  
+&nbsp;adminPassword:{adminPassword},  
+&nbsp;accessPassword:{accessPassword}  
   
 GET /room/  
 RESPONSE:  
