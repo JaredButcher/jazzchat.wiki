@@ -97,6 +97,10 @@ REQUEST:
 ```
 UPDATE:  
   roomId:{roomId},  
-  sender:{userName},  
-  message{message}  
+  message: {  
+      id: #,
+      sender:{userName},  
+      message:{message},  
+      timeStamp:{timestamp} -unix timestamp in seconds   
+    }  
 ```
