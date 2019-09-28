@@ -31,7 +31,7 @@ GET /room/{roomID}
 REQUEST:  
   accessPassword:{accessPassword}, -optional  
   messageCount: #,  
-  messageOffset: #  
+  messageOffset: {messageId}  
 RESPONSE:  
   successful:{bool},  
   name:{roomName},  
