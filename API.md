@@ -6,7 +6,8 @@ REQUEST:
   adminPassword:{adminPassword},  
   accessPassword:{accessPassword}　-optional  
 RESPONSE:  
-  sucessful:{bool}  
+  sucessful:{bool},  
+  errMsg:{errorMsg}  
   
 GET /server/  
 RESPONSE:  
@@ -23,7 +24,8 @@ DELETE /room/{roomID}
 REQUEST:  
   adminPassword:{adminPassword}  
 RESPONSE:  
-  sucessful:{bool}  
+  sucessful:{bool},  
+  errMsg:{errorMsg}  
   
 GET /room/{roomID}  
 REQUEST:  
@@ -47,8 +49,9 @@ REQUEST:
   user:{userName},  
   message:{message}  
 RESPONSE:  
-  sucessful:{bool}  
-  
+  sucessful:{bool},  
+  errMsg:{errorMsg}  
+    
 WEBSOCKET  
 REQUEST:  
   subscribe:{
@@ -56,7 +59,8 @@ REQUEST:
     accessPassword:{accessPassword} -optional  
   }  
 RESPONSE:  
-  sucessful:{bool}  
+  sucessful:{bool},  
+  errorMsg:{errorMsg}  
   
 REQUEST   
   unsubscribe:{roomId}  
