@@ -1,5 +1,5 @@
 [POST /createRoom/ ](https://github.com/JaredButcher/jazzchat/wiki/createRoom)
-  
+```
 GET /server/  
 RESPONSE:  
   name:{serverName},
