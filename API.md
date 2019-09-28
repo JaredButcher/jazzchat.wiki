@@ -46,12 +46,12 @@ RESPONSE:
   successful:{bool},  
   errMsg:{errorMsg},  
   name:{roomName},  
-  messages:[  
+  messages:[  -ordered by roomId  
     {  
-      id: #,  
+      id: #, -sequental integers  
       sender:{userName},  
       message:{message},  
-      timeStamp:{timestamp}  
+      timeStamp:{timestamp} -unix timestamp in seconds   
     }  
   ]  
 RESPONSE STATUS CODES:  
