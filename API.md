@@ -6,6 +6,7 @@ REQUEST:
   adminPassword:{adminPassword},  
   accessPassword:{accessPassword}　-optional  
 RESPONSE:  
+  newRoomId:{roomId},  
   successful:{bool},   
   errMsg:{errorMsg}  
 RESPONSE STATUS CODES:  
