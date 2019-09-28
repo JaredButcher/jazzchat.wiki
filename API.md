@@ -1,13 +1,4 @@
-```
-POST /createRoom/ 
-REQUEST:  
-  name:{roomName},  
-  description:{description},  
-  adminPassword:{adminPassword},  
-  accessPassword:{accessPassword}　-optional  
-RESPONSE:  
-  successful:{bool},  
-  errMsg:{errorMsg}  
+[POST /createRoom/ ](https://github.com/JaredButcher/jazzchat/wiki/createRoom)
   
 GET /server/  
 RESPONSE:  
