@@ -1,9 +1,12 @@
 ```
-POST /createRoom/  
+POST /createRoom/ 
+REQUEST:  
   name:{roomName},  
   description:{description},  
   adminPassword:{adminPassword},  
   accessPassword:{accessPassword}　-optional  
+RESPONSE:  
+  sucessful:{bool}  
   
 GET /server/  
 RESPONSE:  
@@ -17,7 +20,10 @@ RESPONSE:
   ]  
   
 DELETE /room/{roomID}  
+REQUEST:  
   adminPassword:{adminPassword}  
+RESPONSE:  
+  sucessful:{bool}  
   
 GET /room/{roomID}  
 REQUEST:  
@@ -25,6 +31,7 @@ REQUEST:
   messageCount: #,  
   messageOffset: #  
 RESPONSE:  
+  sucessful:{bool},  
   name:{roomName},  
   messages:[  
     {  
@@ -35,17 +42,21 @@ RESPONSE:
     }  
   ]  
   
-  
-POST /server/{serverID}/message  
+POST /room/{roomID}/message  
+REQUEST:  
   user:{userName},  
   message:{message}  
+RESPONSE:  
+  sucessful:{bool}  
   
 WEBSOCKET  
-REQUEST  
+REQUEST:  
   subscribe:{
     roomId:{roomId},
     accessPassword:{accessPassword} -optional  
   }  
+RESPONSE:  
+  sucessful:{bool}  
   
 REQUEST   
   unsubscribe:{roomId}  
