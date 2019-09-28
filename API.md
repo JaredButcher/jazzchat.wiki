@@ -1,34 +1,34 @@
 POST /createRoom/  
-  name:{roomName},  
-  adminPassword:{adminPassword},  
-  accessPassword:{accessPassword}  
+*Tabspace*name:{roomName},  
+*Tabspace*adminPassword:{adminPassword},  
+*Tabspace*accessPassword:{accessPassword}  
   
 GET /room/  
 RESPONSE:  
-  rooms:[  
-    {  
-      id:{roomId},  
-      name:{roomName}  
-    }  
-  ]  
+*Tabspace*rooms:[  
+*Tabspace**Tabspace*{  
+*Tabspace**Tabspace**Tabspace*id:{roomId},  
+*Tabspace**Tabspace**Tabspace*name:{roomName}  
+*Tabspace**Tabspace*}  
+*Tabspace*]  
   
 GET /room/{roomID}  
 REQUEST:  
-  accessPassword:{accessPassword},  
-  messageLowerBound: #,  
-  messageUpperBound: #  
+*Tabspace*accessPassword:{accessPassword},  
+*Tabspace*messageLowerBound: #,  
+*Tabspace*messageUpperBound: #  
 RESPONSE:  
-  name:{roomName},  
-  messages:[  
-    {  
-      id: #,  
-      user:{sendingUserName},  
-      message:{message}  
-    }  
-  ]  
+*Tabspace*name:{roomName},  
+*Tabspace*messages:[  
+*Tabspace**Tabspace*{  
+*Tabspace**Tabspace**Tabspace*id: #,  
+*Tabspace**Tabspace**Tabspace*user:{sendingUserName},  
+*Tabspace**Tabspace**Tabspace*message:{message}  
+*Tabspace**Tabspace*}  
+*Tabspace*]  
        
   
 POST /server/{serverID}/message  
-  user:{userName},  
-  message:{message}  
+*Tabspace*user:{userName},  
+*Tabspace*message:{message}  
 
