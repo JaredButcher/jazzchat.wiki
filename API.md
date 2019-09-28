@@ -11,7 +11,8 @@ RESPONSE:
 RESPONSE STATUS CODES:  
   401: UNAUTHORIZED - password is incorrect 
   422: UNPROCESSABLE ENTITY- argument is too long or missing   
-
+```
+```
 GET /server/  
 RESPONSE:  
   name:{serverName},
@@ -38,14 +39,14 @@ GET /room/{roomID}
 REQUEST:  
   accessPassword:{accessPassword}, -optional  
   messageCount: #,  
-  messageOffset: {messageId}  
+  messageOffset: {messageId} -optional  
 RESPONSE:  
   successful:{bool},  
   errMsg:{errorMsg},  
   name:{roomName},  
   messages:[  
     {  
-    id: #,  
+      id: #,  
       sender:{userName},  
       message:{message},  
       timeStamp:{timestamp}  
