@@ -33,7 +33,7 @@ REQUEST:
   messageCount: #,  
   messageOffset: #  
 RESPONSE:  
-  sucessful:{bool},  
+  successful:{bool},  
   name:{roomName},  
   messages:[  
     {  
