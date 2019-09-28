@@ -22,6 +22,7 @@ RESPONSE:
       id:{roomId},  
       name:{roomName},  
       description:{description},  
+      hasPassword:{hasPassword},  
     }  
   ]   
 ```
@@ -52,8 +53,7 @@ RESPONSE:
     {  
       id: #, -sequental integers  
       sender:{userName},  
-      message:{message},  
-      hasPassword:{hasPassword},  
+      message:{message},    
       timeStamp:{timestamp} -unix timestamp in seconds   
     }  
   ]  
