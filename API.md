@@ -23,7 +23,8 @@ RESPONSE:
       description:{description},  
     }  
   ]   
-  
+```
+```
 DELETE /room/{roomID}  
 REQUEST:  
   adminPassword:{adminPassword}  
@@ -34,7 +35,8 @@ RESPONSE STATUS CODES:
   401: UNAUTHORIZED - password is incorrect  
   404: NOT FOUND - room not found  
   422: UNPROCESSABLE ENTITY- argument is too long or missing  
-  
+```
+```
 GET /room/{roomID}  
 REQUEST:  
   accessPassword:{accessPassword}, -optional  
@@ -56,7 +58,8 @@ RESPONSE STATUS CODES:
   401: UNAUTHORIZED - password is incorrect  
   404: NOT FOUND - room not found  
   422: UNPROCESSABLE ENTITY- argument is too long or missing  
-  
+```
+```
 POST /room/{roomID}/message  
 REQUEST:  
   user:{userName},  
@@ -70,8 +73,9 @@ RESPONSE STATUS CODES:
   401: UNAUTHORIZED - password is incorrect  
   404: NOT FOUND - room not found  
   422: UNPROCESSABLE ENTITY- argument is too long or missing  
-    
+```
 WEBSOCKET ----------------------------------------------  
+```
 REQUEST:  
   subscribe:{
     roomId:{roomId},
@@ -84,10 +88,12 @@ RESPONSE STATUS CODES:
   401: UNAUTHORIZED - password is incorrect  
   404: NOT FOUND - room not found  
   422: UNPROCESSABLE ENTITY- argument is too long or missing  
-  
+```
+```
 REQUEST:   
   unsubscribe:{roomId}  
-   
+```
+```
 UPDATE:  
   roomId:{roomId},  
   sender:{userName},  
